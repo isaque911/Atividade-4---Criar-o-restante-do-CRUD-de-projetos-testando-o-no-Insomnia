@@ -1,0 +1,149 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-11-29T00:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:v2023.5.8",
+  "resources": [
+    {
+      "_id": "wrk_exoapi",
+      "parentId": null,
+      "modified": 1790000000000,
+      "created": 1790000000000,
+      "name": "ExoApi - CRUD de Projetos",
+      "description": "",
+      "scope": "collection",
+      "_type": "workspace"
+    },
+    {
+      "_id": "req_exo1",
+      "parentId": "wrk_exoapi",
+      "modified": 1790000000000,
+      "created": 1790000000000,
+      "url": "https://localhost:7154/api/projetos",
+      "name": "1 - Listar projetos (GET)",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -1789999999999,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_exo2",
+      "parentId": "wrk_exoapi",
+      "modified": 1790000000000,
+      "created": 1790000000000,
+      "url": "https://localhost:7154/api/projetos",
+      "name": "2 - Cadastrar projeto (POST)",
+      "description": "",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nomeDoProjeto\": \"Projeto D - Senai FIT\",\n  \"area\": \"Saúde\",\n  \"status\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1789999999998,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_exo3",
+      "parentId": "wrk_exoapi",
+      "modified": 1790000000000,
+      "created": 1790000000000,
+      "url": "https://localhost:7154/api/projetos/4",
+      "name": "3 - Buscar projeto por id (GET)",
+      "description": "",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -1789999999997,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_exo4",
+      "parentId": "wrk_exoapi",
+      "modified": 1790000000000,
+      "created": 1790000000000,
+      "url": "https://localhost:7154/api/projetos/4",
+      "name": "4 - Atualizar projeto (PUT)",
+      "description": "",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"nomeDoProjeto\": \"Projeto D - Senai Games\",\n  \"area\": \"Entretenimento\",\n  \"status\": false\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "metaSortKey": -1789999999996,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    },
+    {
+      "_id": "req_exo5",
+      "parentId": "wrk_exoapi",
+      "modified": 1790000000000,
+      "created": 1790000000000,
+      "url": "https://localhost:7154/api/projetos/4",
+      "name": "5 - Deletar projeto (DELETE)",
+      "description": "",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "metaSortKey": -1789999999995,
+      "isPrivate": false,
+      "settingStoreCookies": true,
+      "settingSendCookies": true,
+      "settingDisableRenderRequestBody": false,
+      "settingEncodeUrl": true,
+      "settingRebuildPath": true,
+      "settingFollowRedirects": "global",
+      "_type": "request"
+    }
+  ]
+}
